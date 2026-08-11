@@ -1,0 +1,13 @@
+{
+  "name": "qualtrion-root",
+  "private": true,
+  "workspaces": [
+    "pixel-perfect-magic-785"
+  ],
+  "scripts": {
+    "dev": "npm --prefix pixel-perfect-magic-785 run dev",
+    "build": "npm --prefix pixel-perfect-magic-785 run build",
+    "lint": "npm --prefix pixel-perfect-magic-785 run lint",
+    "preview": "npm --prefix pixel-perfect-magic-785 run preview"
+  }
+}
